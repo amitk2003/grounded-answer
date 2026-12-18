@@ -1,0 +1,4 @@
+# Optional extras for local inference; install only if enabling NLI.
+transformers>=4.40,<5
+torch>=2.2
+sentencepiece>=0.2
